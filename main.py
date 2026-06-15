@@ -59,8 +59,12 @@ def main():
         print("3. update a you tube video ")
         print("4. delete a you tube video ")
         print("5. Exit the app ")
-        choice = int(input("Enter your choice : "))
-        # print(videos)
+        
+        try:
+            choice = int(input("Enter your choice : "))
+        except ValueError:
+            print("Please enter a valid number")
+            continue
 
         match choice:
             case 1:
